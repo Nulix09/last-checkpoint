@@ -1,0 +1,7 @@
+I feel confident and excited to take the next step in my career path as a Full Stack Web Developer. Throughout this Bootcamp, I’ve not only gained a solid foundation in front-end and back-end development, but I’ve also grown in terms of problem-solving, teamwork, and adapting to real-world challenges. I'm ready to apply my skills in a professional setting and continue learning through practical experience.
+
+This Bootcamp has been a transformative experience for me. I’ve learned how to build responsive and dynamic applications using the MERN stack (MongoDB, Express.js, React.js, and Node.js), and I’ve also become comfortable with tools like Git, GitHub, Postman, and deployment platforms.
+
+More than just coding, I’ve developed critical thinking, collaboration, and project management skills by working on group projects and facing deadlines. I now understand the importance of writing clean, maintainable code and thinking about user experience.
+
+Overall, I’m proud of what I’ve achieved so far and excited about what comes next.
